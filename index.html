@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLACK GOLD | HAQIQIY USLUB. HAQIQIY XARAKTER.</title>
+  <!-- Google Fonts: Cinzel, Cormorant Garamond & Plus Jakarta Sans, Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            deepBlack: '#080808',
+            darkCharcoal: '#151515',
+            charcoalLight: '#1E1E1E',
+            metallicGold: '#C6A04A',
+            champagneGold: '#DCC38A',
+            darkGold: '#8F6F28',
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            serifLuxury: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Montserrat', 'sans-serif'],
+          },
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =========================================
+       1. ASOSIY O'ZGARUVCHILAR VA RESET
+    ========================================= */
+    :root {
+      --deep-black: #080808;
+      --dark-charcoal: #151515;
+      --metallic-gold: #C6A04A;
+      --champagne-gold: #DCC38A;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--deep-black);
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', 'Montserrat', sans-serif;
+      overflow-x: hidden;
+      selection-background-color: #C6A04A;
+    }
+
+    ::selection {
+      background: #C6A04A;
+      color: #080808;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080808;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #8F6F28, #C6A04A, #DCC38A);
+      border-radius: 3px;
+    }
+
+    /* =========================================
+       2. METALLIC GOLD GRADIENTS & EFFECTS
+    ========================================= */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E2B3 0%, #C6A04A 45%, #8F6F28 75%, #DCC38A 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: goldTextShine 6s linear infinite;
+    }
+
+    @keyframes goldTextShine {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #C6A04A 0%, #DCC38A 50%, #A98332 100%);
+      color: #080808;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gold-btn::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 40%;
+      height: 200%;
+      background: rgba(255, 255, 255, 0.45);
+      transform: rotate(25deg);
+      transition: all 0.6s ease;
+    }
+
+    .gold-btn:hover::after {
+      left: 130%;
+    }
+
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px -5px rgba(198, 160, 74, 0.5);
+    }
+
+    .outline-gold-btn {
+      border: 1px solid rgba(198, 160, 74, 0.65);
+      color: #DCC38A;
+      background: rgba(8, 8, 8, 0.55);
+      backdrop-filter: blur(8px);
+      letter-spacing: 0.12em;
+      transition: all 0.35s ease;
+    }
+
+    .outline-gold-btn:hover {
+      background: rgba(198, 160, 74, 0.15);
+      border-color: #DCC38A;
+      color: #FFFFFF;
+      box-shadow: 0 0 25px rgba(198, 160, 74, 0.25);
+    }
+
+    /* Animated Gold Border */
+    .animated-gold-border {
+      position: relative;
+      border: 1px solid rgba(198, 160, 74, 0.25);
+      transition: border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .animated-gold-border::before,
+    .animated-gold-border::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #DCC38A, #C6A04A);
+      transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 10;
+    }
+
+    .animated-gold-border::before {
+      top: -1px;
+      left: 0;
+    }
+
+    .animated-gold-border::after {
+      bottom: -1px;
+      right: 0;
+    }
+
+    .animated-gold-border:hover {
+      border-color: rgba(198, 160, 74, 0.55);
+      box-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.9), 0 0 25px rgba(198, 160, 74, 0.12);
+    }
+
+    .animated-gold-border:hover::before,
+    .animated-gold-border:hover::after {
+      width: 100%;
+    }
+
+    /* =========================================
+       3. LUXURY LOADING SCREEN
+    ========================================= */
+    #luxury-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #080808;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.8s ease;
+    }
+
+    #luxury-loader.hidden-loader {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-bar-track {
+      width: 240px;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .loader-bar-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #8F6F28, #C6A04A, #F3E2B3);
+      animation: loadProgress 1.6s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+    }
+
+    @keyframes loadProgress {
+      0% { width: 0%; }
+      60% { width: 78%; }
+      100% { width: 100%; }
+    }
+
+    /* =========================================
+       4. HERO CINEMATIC REVEAL & PARALLAX
+    ========================================= */
+    .hero-bg-image {
+      transform: scale(1.12);
+      animation: heroZoomOut 2.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      will-change: transform;
+    }
+
+    @keyframes heroZoomOut {
+      from { transform: scale(1.14); filter: brightness(0.35); }
+      to { transform: scale(1.03); filter: brightness(0.62); }
+    }
+
+    .hero-fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: fadeUpReveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-1 { animation-delay: 0.4s; }
+    .delay-2 { animation-delay: 0.65s; }
+    .delay-3 { animation-delay: 0.9s; }
+    .delay-4 { animation-delay: 1.15s; }
+
+    @keyframes fadeUpReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* =========================================
+       5. SCROLL REVEAL & HOVER ZOOM
+    ========================================= */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .img-zoom-container {
+      overflow: hidden;
+    }
+
+    .img-zoom-container img {
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+    }
+
+    .group:hover .img-zoom-container img {
+      transform: scale(1.08);
+    }
+
+    /* =========================================
+       6. DRAWERS, MODALS & TOAST
+    ========================================= */
+    .drawer-backdrop {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+    .drawer-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .drawer-panel {
+      transform: translateX(100%);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drawer-panel.active {
+      transform: translateX(0);
+    }
+
+    .mobile-drawer-panel {
+      transform: translateX(-100%);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .mobile-drawer-panel.active {
+      transform: translateX(0);
+    }
+
+    .modal-container {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(0.95);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .modal-container.active {
+      opacity: 1;
+      visibility: visible;
+      transform: scale(1);
+    }
+
+    /* Glass Navbar */
+    .glass-nav {
+      background: rgba(8, 8, 8, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(198, 160, 74, 0.18);
+    }
+  </style>
+</head>
+<body class="bg-deepBlack text-white antialiased selection:bg-metallicGold selection:text-deepBlack">
+
+  <!-- =================================================================
+       LUXURY LOADING SCREEN
+  ================================================================= -->
+  <div id="luxury-loader" aria-label="Yuklanmoqda">
+    <div class="relative flex flex-col items-center">
+      <!-- Luxury Monogram Emblem -->
+      <div class="w-20 h-20 rounded-full border border-metallicGold/40 flex items-center justify-center mb-6 relative">
+        <div class="absolute inset-1 rounded-full border border-champagneGold/20 animate-spin" style="animation-duration: 8s;"></div>
+        <span class="font-display text-2xl font-bold tracking-widest gold-gradient-text">BG</span>
+      </div>
+      <h2 class="font-display text-2xl sm:text-3xl tracking-[0.35em] font-bold text-white mb-2">BLACK GOLD</h2>
+      <p class="text-[11px] uppercase tracking-[0.3em] text-champagneGold/80 mb-6">HAQIQIY USLUB. HAQIQIY XARAKTER.</p>
+      <div class="loader-bar-track rounded-full">
+        <div class="loader-bar-fill rounded-full"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       STICKY NAVIGATION HEADER
+  ================================================================= -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-500 glass-nav">
+    <!-- Top Micro-Announcement Bar -->
+    <div class="bg-darkCharcoal/90 border-b border-metallicGold/15 py-1.5 px-4 text-center hidden sm:block">
+      <p class="text-[11px] tracking-[0.22em] uppercase text-champagneGold/90">
+        585 VA 750 PROBALI SERTIFIKATLANGAN OLTIIN &bull; O‘ZBEKISTON BO‘YLAB XAVFSIZ KURYER YETKAZIB BERISH
+      </p>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Mobile Menu Trigger -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2.5 text-champagneGold hover:text-white transition rounded-lg border border-metallicGold/20" aria-label="Menyuni ochish">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+        </svg>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-lg border border-metallicGold/50 bg-darkCharcoal flex items-center justify-center group-hover:border-champagneGold transition">
+          <span class="font-display font-bold text-base tracking-wider gold-gradient-text">BG</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-lg sm:text-xl font-bold tracking-[0.26em] text-white leading-none">BLACK GOLD</span>
+          <span class="text-[9px] tracking-[0.28em] text-metallicGold uppercase mt-1 hidden sm:inline-block">Fine Men's Jewelry</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#hero" class="text-xs uppercase tracking-[0.2em] text-white/80 hover:text-champagneGold transition">Bosh sahifa</a>
+        <a href="#categories" class="text-xs uppercase tracking-[0.2em] text-white/80 hover:text-champagneGold transition">Kategoriyalar</a>
+        <a href="#catalog" class="text-xs uppercase tracking-[0.2em] text-white/80 hover:text-champagneGold transition">Kolleksiya</a>
+        <a href="#exclusive" class="text-xs uppercase tracking-[0.2em] text-metallicGold font-semibold hover:text-champagneGold transition">Exclusive</a>
+        <a href="#trust" class="text-xs uppercase tracking-[0.2em] text-white/80 hover:text-champagneGold transition">Kafolat</a>
+        <a href="#footer" class="text-xs uppercase tracking-[0.2em] text-white/80 hover:text-champagneGold transition">Aloqa</a>
+      </nav>
+
+      <!-- Action Icons -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Quick Search Scroll/Focus -->
+        <button id="nav-search-btn" class="p-2.5 rounded-lg text-white/80 hover:text-champagneGold hover:bg-white/5 transition" title="Qidirish">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </button>
+
+        <!-- Wishlist Drawer Button -->
+        <button id="open-wishlist-btn" class="relative p-2.5 rounded-lg text-white/80 hover:text-champagneGold hover:bg-white/5 transition" title="Sevimlilar">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+          </svg>
+          <span id="wishlist-count" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-darkCharcoal border border-metallicGold text-champagneGold text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <!-- Cart Drawer Button -->
+        <button id="open-cart-btn" class="relative flex items-center gap-2 px-3 py-2 rounded-lg bg-darkCharcoal border border-metallicGold/40 hover:border-champagneGold text-white transition" title="Savatcha">
+          <svg class="w-5 h-5 text-metallicGold" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
+          </svg>
+          <span class="hidden md:inline text-xs uppercase tracking-widest text-champagneGold font-medium">Savatcha</span>
+          <span id="cart-count" class="min-w-[20px] h-[20px] px-1.5 rounded-full bg-metallicGold text-deepBlack text-[11px] font-bold flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================================================================
+       HERO SECTION (FULL SCREEN CINEMATIC)
+  ================================================================= -->
+  <section id="hero" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden pt-20">
+    <!-- Parallax Background Luxury Image: Dark Suited Man with Gold Watch/Chain Aesthetic -->
+    <div id="hero-parallax-wrapper" class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=2000&q=85"
+        alt="BLACK GOLD - Zamonaviy erkak va oltin aksessuarlar"
+        onerror="this.src='https://placehold.co/1920x1080/080808/C6A04A?text=BLACK+GOLD+LUXURY'"
+        class="w-full h-full object-cover object-center hero-bg-image"
+      />
+      <!-- Dark Cinematic Vignette Overlays -->
+      <div class="absolute inset-0 bg-gradient-to-r from-deepBlack via-deepBlack/80 to-deepBlack/35"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-deepBlack via-transparent to-deepBlack/75"></div>
+    </div>
+
+    <!-- Gold Particle Canvas -->
+    <canvas id="gold-particles" class="absolute inset-0 z-10 pointer-events-none"></canvas>
+
+    <!-- Decorative Vertical Gold Lines -->
+    <div class="hidden xl:block absolute left-10 top-32 bottom-20 w-[1px] bg-gradient-to-b from-transparent via-metallicGold/35 to-transparent z-10"></div>
+    <div class="hidden xl:block absolute right-10 top-32 bottom-20 w-[1px] bg-gradient-to-b from-transparent via-metallicGold/35 to-transparent z-10"></div>
+
+    <!-- Hero Foreground Content -->
+    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 md:py-24">
+      <div class="max-w-3xl">
+        <!-- Brand Crest Pill -->
+        <div class="hero-fade-up inline-flex items-center gap-3 px-4 py-2 rounded-full bg-darkCharcoal/85 border border-metallicGold/40 backdrop-blur-md mb-7">
+          <span class="w-2 h-2 rounded-full bg-metallicGold animate-ping"></span>
+          <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.28em] text-champagneGold">
+            HAQIQIY USLUB. HAQIQIY XARAKTER.
+          </span>
+        </div>
+
+        <!-- Primary English Display Headline -->
+        <h1 class="hero-fade-up delay-1 font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-[0.08em] leading-[1.05] text-white mb-4">
+          STYLE IS <span class="gold-gradient-text block sm:inline">POWER.</span>
+        </h1>
+
+        <!-- Uzbek Subtitle -->
+        <h2 class="hero-fade-up delay-2 font-serifLuxury text-2xl sm:text-3xl md:text-4xl font-semibold tracking-[0.06em] text-champagneGold mb-5">
+          USLUBINGIZ — SIZNING XARAKTERINGIZ.
+        </h2>
+
+        <!-- Description -->
+        <p class="hero-fade-up delay-3 text-base sm:text-lg text-white/75 font-light max-w-xl leading-relaxed mb-10 border-l-2 border-metallicGold pl-5">
+          Erkaklar uchun maxsus yaratilgan premium oltin kolleksiyasi. 585 va 750 probali sof oltin, qo‘l mehnati va liderlar xarakterini aks ettiruvchi mukammal geometriya.
+        </p>
+
+        <!-- Dual CTA Buttons -->
+        <div class="hero-fade-up delay-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-5">
+          <a href="#catalog" class="gold-btn px-8 py-4 rounded-xl text-xs sm:text-sm uppercase text-center shadow-2xl">
+            KOLLEKSIYANI KO‘RISH
+          </a>
+          <a href="#exclusive" class="outline-gold-btn px-8 py-4 rounded-xl text-xs sm:text-sm uppercase font-semibold text-center">
+            ENG MASHHUR MAHSULOTLAR
+          </a>
+        </div>
+
+        <!-- Luxury Metrics Strip -->
+        <div class="hero-fade-up delay-4 mt-14 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
+          <div>
+            <p class="font-display text-xl sm:text-2xl font-bold gold-gradient-text">585 / 750</p>
+            <p class="text-[11px] uppercase tracking-widest text-white/60 mt-1">Davlat Probasi</p>
+          </div>
+          <div>
+            <p class="font-display text-xl sm:text-2xl font-bold gold-gradient-text">100%</p>
+            <p class="text-[11px] uppercase tracking-widest text-white/60 mt-1">Asillik Sertifikati</p>
+          </div>
+          <div>
+            <p class="font-display text-xl sm:text-2xl font-bold gold-gradient-text">VIP</p>
+            <p class="text-[11px] uppercase tracking-widest text-white/60 mt-1">Maxsus Qadoq</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <a href="#categories" class="absolute bottom-7 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-champagneGold/70 hover:text-champagneGold transition">
+      <span class="text-[10px] uppercase tracking-[0.3em]">Pastga</span>
+      <div class="w-[1px] h-8 bg-gradient-to-b from-metallicGold to-transparent"></div>
+    </a>
+  </section>
+
+  <!-- =================================================================
+       7 CATEGORIES SHOWCASE SECTION
+  ================================================================= -->
+  <section id="categories" class="py-24 bg-deepBlack relative border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Heading -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal-on-scroll">
+        <div>
+          <span class="text-xs uppercase tracking-[0.3em] text-metallicGold font-semibold block mb-3">ERKAKLAR ZARGARLIK YO‘NALISHLARI</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-wider text-white">
+            TANLANGAN <span class="gold-gradient-text">KATEGORIYALAR</span>
+          </h2>
+        </div>
+        <p class="text-white/60 text-sm max-w-md mt-4 md:mt-0">
+          O‘zingizga mos uslubni tanlang — har bir yo‘nalish kuch, maqom va abadiy klassikani o‘zida mujassam etgan.
+        </p>
+      </div>
+
+      <!-- 7 Categories Bento/Editorial Grid -->
+      <div id="categories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Populated dynamically via JS for interactive filtering -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       MAIN INTERACTIVE PRODUCT CATALOG (16+ UNIQUE PRODUCTS)
+  ================================================================= -->
+  <section id="catalog" class="py-24 bg-darkCharcoal/55 relative border-t border-metallicGold/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-[0.3em] text-metallicGold font-semibold block mb-3">BLACK GOLD KATALOGI</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-wider text-white mb-4">
+          ERKAKLAR <span class="gold-gradient-text">KOLLEKSIYASI</span>
+        </h2>
+        <p class="text-white/65 text-sm sm:text-base">
+          Har bir buyum individual og‘irlik, asillik probasi va unikal seriya raqamiga ega.
+        </p>
+      </div>
+
+      <!-- Filter, Search & Sort Control Panel -->
+      <div class="bg-darkCharcoal border border-metallicGold/25 rounded-2xl p-4 sm:p-6 mb-10 shadow-2xl reveal-on-scroll">
+        <div class="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between mb-5">
+          <!-- Real-Time Search Input -->
+          <div class="relative flex-1">
+            <svg class="w-5 h-5 text-metallicGold absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input
+              type="text"
+              id="product-search-input"
+              placeholder="Mahsulot nomi, kodi (masalan: BG-750) yoki proba bo‘yicha qidiring..."
+              class="w-full bg-deepBlack border border-white/15 focus:border-metallicGold rounded-xl pl-12 pr-10 py-3.5 text-sm text-white placeholder-white/40 outline-none transition"
+            />
+            <button id="clear-search-btn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-white/50 hover:text-white text-xs px-2 py-1">
+              Tozalash
+            </button>
+          </div>
+
+          <!-- Sort Dropdown & Results Counter -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div class="flex items-center gap-2 bg-deepBlack border border-white/15 rounded-xl px-4 py-3">
+              <span class="text-xs text-white/50 uppercase tracking-wider whitespace-nowrap">Saralash:</span>
+              <select id="sort-select" class="bg-transparent text-sm text-champagneGold font-medium outline-none cursor-pointer w-full">
+                <option value="default" class="bg-deepBlack text-white">Tavsiya etilgan</option>
+                <option value="price-asc" class="bg-deepBlack text-white">Narx: Arzondan qimmatga</option>
+                <option value="price-desc" class="bg-deepBlack text-white">Narx: Qimmatdan arzonga</option>
+                <option value="weight-desc" class="bg-deepBlack text-white">Og‘irlik: Og‘iridan yengiliga</option>
+              </select>
+            </div>
+            <div class="px-4 py-3 rounded-xl bg-deepBlack/70 border border-metallicGold/20 text-center">
+              <span id="catalog-counter" class="text-xs uppercase tracking-widest text-champagneGold font-semibold">16 ta mahsulot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="category-filter-pills" class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 scrollbar-none">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Dynamically rendered 16+ unique luxury items -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-catalog-state" class="hidden text-center py-20 bg-darkCharcoal/60 rounded-2xl border border-white/10">
+        <div class="w-16 h-16 rounded-full bg-metallicGold/10 border border-metallicGold/30 flex items-center justify-center mx-auto mb-4 text-metallicGold">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-2">Mos mahsulot topilmadi</h3>
+        <p class="text-white/60 text-sm mb-6">Qidiruv so‘zini o‘zgartirib ko‘ring yoki barcha kategoriyalarni tanlang.</p>
+        <button id="reset-filters-btn" class="gold-btn px-6 py-3 rounded-xl text-xs uppercase">Barcha mahsulotlarni ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       EXCLUSIVE COLLECTION SECTION ("MADE FOR MEN WHO LEAD.")
+  ================================================================= -->
+  <section id="exclusive" class="py-28 bg-deepBlack relative overflow-hidden border-t border-metallicGold/25">
+    <!-- Ambient Gold Glow -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] rounded-full bg-metallicGold/10 blur-[140px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Top Editorial Banner -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16 reveal-on-scroll">
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-metallicGold/40 bg-metallicGold/10 mb-5">
+            <span class="text-[11px] uppercase tracking-[0.28em] text-champagneGold font-semibold">LIMITED EDITION &bull; 750 PROBA</span>
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-wider text-white leading-tight mb-5">
+            MADE FOR MEN <span class="gold-gradient-text">WHO LEAD.</span>
+          </h2>
+          <p class="font-serifLuxury text-2xl text-champagneGold mb-4">
+            Liderlar uchun cheklangan miqdorda yaratilgan eksklyuziv kolleksiya.
+          </p>
+          <p class="text-white/70 text-sm sm:text-base leading-relaxed mb-8">
+            BLACK GOLD Exclusive seriyasidagi har bir zargarlik buyumi ustalarimiz tomonidan 750 probali sof oltindan qo‘lda ishlanadi. Og‘ir vazn, mukammal sayqallangan qirralar va yuqori maqom ramzi.
+          </p>
+          <div class="flex flex-wrap gap-6 text-xs uppercase tracking-widest text-white/80">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-metallicGold"></span>
+              <span>Individual raqamlangan</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-metallicGold"></span>
+              <span>Shaxsiy gravirovka imkoniyati</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Large Cinematic Showcase Image -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden animated-gold-border group shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1400&q=85"
+              alt="MADE FOR MEN WHO LEAD - Exclusive Gold Luxury"
+              onerror="this.src='https://placehold.co/900x600/151515/C6A04A?text=MADE+FOR+MEN+WHO+LEAD'"
+              class="w-full h-[380px] sm:h-[440px] object-cover group-hover:scale-105 transition duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-deepBlack via-deepBlack/25 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 flex items-end justify-between">
+              <div>
+                <p class="text-xs uppercase tracking-[0.25em] text-metallicGold mb-1">FLAGMAN SERIYA</p>
+                <h3 class="font-display text-2xl font-bold text-white">IMPERIAL SOVEREIGN 750</h3>
+              </div>
+              <span class="px-3 py-1.5 rounded-lg bg-deepBlack/85 border border-metallicGold/50 text-xs font-bold text-champagneGold">
+                750 PROBA
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Exclusive Flagship Cards -->
+      <div id="exclusive-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Populated dynamically with Exclusive products -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       TRUST & HERITAGE SECTION (ISHONCH VA SIFAT KAFOLATI)
+  ================================================================= -->
+  <section id="trust" class="py-24 bg-darkCharcoal border-t border-b border-metallicGold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <span class="text-xs uppercase tracking-[0.3em] text-metallicGold font-semibold block mb-3">RASMIY KAFOLAT VA STANDARTLAR</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-wider text-white mb-4">
+          ISHONCH VA <span class="gold-gradient-text">SIFAT KAFOLATI</span>
+        </h2>
+        <p class="text-white/65 text-sm sm:text-base">
+          BLACK GOLD mijozlariga faqat davlat standartlariga to‘liq javob beruvchi, laboratoriya tekshiruvidan o‘tgan asl oltin buyumlarni taqdim etadi.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">585 VA 750 PROBALI OLTIIN</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            Barcha zargarlik buyumlari O‘zbekiston Respublikasi Davlat asillik darajasini belgilash palatasi tamg‘asiga ega 585 va 750 probali sof oltindan tayyorlanadi.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">RASMIY SERTIFIKAT VA PASPORT</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            Har bir mahsulotga uning aniq og‘irligi (gramm), probasi, ishlab chiqarilgan sanasi va unikal artikul kodi ko‘rsatilgan rasmiy sifat pasporti ilova qilinadi.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">SIFAT VA QAYTA BAHOLASH KAFOLATI</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            Zargarlik qulflari va payvand choklariga rasmiy texnik xizmat ko‘rsatish kafolati hamda kelajakda yangi kolleksiyaga almashtirish (Trade-In) imkoniyati.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">PREMIUM QADOQLASH</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            Har bir buyurtma mat qora barxat quti, oltin muhrli sertifikat konverti va sovg‘a uchun tayyor hashamatli BLACK GOLD paketida topshiriladi.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">XAVFSIZ YETKAZIB BERISH</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            Toshkent shahri bo‘ylab 2–4 soat ichida shaxsiy kuryer orqali, viloyatlarga esa sug‘urtalangan maxsus xavfsiz pochta xizmati orqali yetkaziladi.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-deepBlack/90 p-7 rounded-2xl animated-gold-border reveal-on-scroll">
+          <div class="w-12 h-12 rounded-xl bg-metallicGold/10 border border-metallicGold/35 flex items-center justify-center text-metallicGold mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white tracking-wide mb-2">SHAXSIY ZARGAR MASLAHATI</h3>
+          <p class="text-white/65 text-sm leading-relaxed">
+            O‘lcham tanlash, zanjir qalinligi yoki sovg‘a borasida ikkilansangiz, shaxsiy konsultantlarimiz Telegram va telefon orqali real foto/video taqdim etadi.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       FOOTER SECTION
+  ================================================================= -->
+  <footer id="footer" class="bg-deepBlack pt-20 pb-10 border-t border-metallicGold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16 border-b border-white/10">
+        <!-- Brand Column -->
+        <div>
+          <a href="#hero" class="flex items-center gap-3 mb-5">
+            <div class="w-11 h-11 rounded-lg border border-metallicGold/60 bg-darkCharcoal flex items-center justify-center">
+              <span class="font-display font-bold text-lg gold-gradient-text">BG</span>
+            </div>
+            <div>
+              <span class="font-display text-xl font-bold tracking-[0.25em] text-white block">BLACK GOLD</span>
+              <span class="text-[10px] tracking-[0.25em] text-metallicGold uppercase">HAQIQIY USLUB. HAQIQIY XARAKTER.</span>
+            </div>
+          </a>
+          <p class="text-white/60 text-sm leading-relaxed mb-6">
+            Erkaklar uchun mo‘ljallangan premium oltin zargarlik buyumlari va hashamatli soatlar uyi. Kuchli dizayn, halol proba va abadiy qadriyat.
+          </p>
+          <!-- Social Buttons -->
+          <div class="flex items-center gap-3">
+            <a href="https://t.me/share/url?url=https://blackgold.uz&text=BLACK%20GOLD%20-%20Erkaklar%20uchun%20premium%20oltin%20kolleksiyasi" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-darkCharcoal border border-metallicGold/30 hover:border-metallicGold hover:bg-metallicGold hover:text-deepBlack flex items-center justify-center text-champagneGold transition" aria-label="Telegram">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+            </a>
+            <a href="#footer" onclick="showToast('Instagram sahifamiz: @blackgold.uz', 'info')" class="w-10 h-10 rounded-xl bg-darkCharcoal border border-metallicGold/30 hover:border-metallicGold hover:bg-metallicGold hover:text-deepBlack flex items-center justify-center text-champagneGold transition" aria-label="Instagram">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Catalog Links -->
+        <div>
+          <h4 class="font-display text-sm font-bold uppercase tracking-[0.22em] text-champagneGold mb-5">KATALOG BO‘LIMLARI</h4>
+          <ul class="space-y-3 text-sm text-white/70">
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Oltin zanjirlar')" class="hover:text-champagneGold transition">Oltin zanjirlar</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Erkaklar uzuklari')" class="hover:text-champagneGold transition">Erkaklar uzuklari</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Oltin bilaguzuklar')" class="hover:text-champagneGold transition">Oltin bilaguzuklar</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Erkaklar brasletlari')" class="hover:text-champagneGold transition">Erkaklar brasletlari</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Kulonlar')" class="hover:text-champagneGold transition">Kulonlar</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Premium soatlar')" class="hover:text-champagneGold transition">Premium soatlar</a></li>
+            <li><a href="#catalog" onclick="selectCategoryAndScroll('Maxsus kolleksiya')" class="hover:text-champagneGold transition">Maxsus kolleksiya</a></li>
+          </ul>
+        </div>
+
+        <!-- Client Info -->
+        <div>
+          <h4 class="font-display text-sm font-bold uppercase tracking-[0.22em] text-champagneGold mb-5">MIJOZLAR UCHUN</h4>
+          <ul class="space-y-3 text-sm text-white/70">
+            <li><a href="#trust" class="hover:text-champagneGold transition">585 va 750 Proba Standarti</a></li>
+            <li><a href="#trust" class="hover:text-champagneGold transition">Asillik Sertifikatlari</a></li>
+            <li><a href="#trust" class="hover:text-champagneGold transition">Yetkazib berish shartlari</a></li>
+            <li><a href="#exclusive" class="hover:text-champagneGold transition">Exclusive Buyurtmalar</a></li>
+            <li><button onclick="openCartDrawer()" class="hover:text-champagneGold transition">Savatchani ko‘rish</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="font-display text-sm font-bold uppercase tracking-[0.22em] text-champagneGold mb-5">ALOQA VA SHOWROOM</h4>
+          <ul class="space-y-4 text-sm text-white/75">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-metallicGold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <span>Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy (BLACK GOLD Flagship Boutique)</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-metallicGold shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <a href="tel:+998901234567" class="hover:text-champagneGold transition">+998 (90) 123-45-67</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-metallicGold shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Har kuni: 10:00 – 22:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Technical / Demo Capabilities Note & Copyright -->
+      <div class="pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-white/50">
+        <p>&copy; 2026 BLACK GOLD. Barcha huquqlar himoyalangan. HAQIQIY USLUB. HAQIQIY XARAKTER.</p>
+        <p class="max-w-xl lg:text-right text-white/45">
+          <span class="text-metallicGold font-semibold">Tizim eslatmasi:</span> Qidiruv, filtrlash, saralash, savatcha, sevimlilar (LocalStorage) va Telegram buyurtma shakllantirish to‘liq frontend rejimida ishlaydi. Onlayn plastik karta to‘lovi (Payme/Click) va ombor CRM sinxronizatsiyasi backend API ulanishini talab qiladi.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =================================================================
+       BACK TO TOP BUTTON
+  ================================================================= -->
+  <button id="back-to-top" aria-label="Tepaga qaytish" class="fixed bottom-6 right-6 z-30 w-12 h-12 rounded-xl bg-darkCharcoal/90 border border-metallicGold/50 text-metallicGold hover:bg-metallicGold hover:text-deepBlack shadow-2xl flex items-center justify-center opacity-0 invisible translate-y-4 transition-all duration-300">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <!-- =================================================================
+       TOAST NOTIFICATION CONTAINER
+  ================================================================= -->
+  <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 sm:left-auto sm:right-24 sm:translate-x-0 z-50 flex flex-col gap-2.5 w-[92%] sm:w-auto max-w-md pointer-events-none"></div>
+
+  <!-- =================================================================
+       MOBILE NAVIGATION DRAWER
+  ================================================================= -->
+  <div id="mobile-drawer-backdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/80 backdrop-blur-sm">
+    <div id="mobile-drawer-panel" class="mobile-drawer-panel w-80 max-w-[85vw] h-full bg-darkCharcoal border-r border-metallicGold/25 p-6 flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-white/10">
+          <span class="font-display text-lg font-bold tracking-[0.22em] gold-gradient-text">BLACK GOLD</span>
+          <button id="close-mobile-menu" class="p-2 rounded-lg text-white/70 hover:text-white border border-white/10">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mt-8 flex flex-col space-y-4">
+          <a href="#hero" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-white/85 hover:text-champagneGold py-2 border-b border-white/5">Bosh sahifa</a>
+          <a href="#categories" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-white/85 hover:text-champagneGold py-2 border-b border-white/5">Kategoriyalar (7)</a>
+          <a href="#catalog" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-white/85 hover:text-champagneGold py-2 border-b border-white/5">Barcha kolleksiya</a>
+          <a href="#exclusive" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-metallicGold font-semibold py-2 border-b border-white/5">Exclusive 750</a>
+          <a href="#trust" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-white/85 hover:text-champagneGold py-2 border-b border-white/5">Ishonch va kafolat</a>
+          <a href="#footer" class="mobile-nav-link text-sm uppercase tracking-[0.2em] text-white/85 hover:text-champagneGold py-2">Aloqa</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-white/10">
+        <p class="text-[11px] uppercase tracking-widest text-champagneGold mb-2">VIP Konsultatsiya</p>
+        <a href="tel:+998901234567" class="text-sm font-semibold text-white block mb-4">+998 (90) 123-45-67</a>
+        <button onclick="closeMobileMenu(); openCartDrawer();" class="gold-btn w-full py-3 rounded-xl text-xs uppercase">Savatchani ochish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       SLIDE-OUT CART DRAWER + TELEGRAM CHECKOUT
+  ================================================================= -->
+  <div id="cart-backdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex justify-end">
+    <div id="cart-panel" class="drawer-panel w-full max-w-md h-full bg-darkCharcoal border-l border-metallicGold/30 flex flex-col justify-between shadow-2xl">
+      <!-- Drawer Header -->
+      <div class="p-6 border-b border-white/10 flex items-center justify-between bg-deepBlack/60">
+        <div>
+          <h3 class="font-display text-lg font-bold tracking-wider text-white">SIZNING SAVATCHANGIZ</h3>
+          <p class="text-xs text-champagneGold/80 mt-0.5">Premium qadoqlash va sertifikat bepul</p>
+        </div>
+        <button id="close-cart-btn" class="p-2 rounded-lg text-white/70 hover:text-white border border-white/10 hover:border-metallicGold/50 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Cart Summary & Telegram Checkout -->
+      <div id="cart-footer" class="p-6 border-t border-metallicGold/25 bg-deepBlack/90 space-y-4">
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-white/65">Jami og‘irlik:</span>
+          <span id="cart-total-weight" class="text-white font-medium">0.0 g</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-sm uppercase tracking-wider text-white/80">Umumiy summa:</span>
+          <span id="cart-total-price" class="font-display text-xl font-bold gold-gradient-text">0 so‘m</span>
+        </div>
+
+        <!-- Customer Quick Input for Telegram Order -->
+        <div class="space-y-2.5 pt-2 border-t border-white/10">
+          <input
+            type="text"
+            id="order-customer-name"
+            placeholder="Ismingiz (masalan: Sardor)"
+            class="w-full bg-darkCharcoal border border-white/15 focus:border-metallicGold rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/40 outline-none"
+          />
+          <input
+            type="tel"
+            id="order-customer-phone"
+            placeholder="Telefon raqamingiz (+998 90 ...)"
+            class="w-full bg-darkCharcoal border border-white/15 focus:border-metallicGold rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-white/40 outline-none"
+          />
+        </div>
+
+        <button id="telegram-order-btn" class="gold-btn w-full py-3.5 rounded-xl text-xs uppercase flex items-center justify-center gap-2 shadow-lg">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>TELEGRAM ORQALI BUYURTMA BERISH</span>
+        </button>
+        <p class="text-[10px] text-center text-white/45">
+          Buyurtma tafsilotlari avtomatik shakllantirilib, BLACK GOLD menejeri Telegramiga yo‘naltiriladi.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       SLIDE-OUT WISHLIST DRAWER
+  ================================================================= -->
+  <div id="wishlist-backdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex justify-end">
+    <div id="wishlist-panel" class="drawer-panel w-full max-w-md h-full bg-darkCharcoal border-l border-metallicGold/30 flex flex-col justify-between shadow-2xl">
+      <div class="p-6 border-b border-white/10 flex items-center justify-between bg-deepBlack/60">
+        <div>
+          <h3 class="font-display text-lg font-bold tracking-wider text-white">SEVIMLI BUYUMLAR</h3>
+          <p class="text-xs text-champagneGold/80 mt-0.5">Saqlangan zargarlik buyumlaringiz</p>
+        </div>
+        <button id="close-wishlist-btn" class="p-2 rounded-lg text-white/70 hover:text-white border border-white/10 hover:border-metallicGold/50 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="wishlist-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="p-6 border-t border-white/10 bg-deepBlack/80">
+        <button id="close-wishlist-footer-btn" class="outline-gold-btn w-full py-3 rounded-xl text-xs uppercase font-semibold">
+          Katalogga qaytish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       PRODUCT QUICK-VIEW DETAIL MODAL
+  ================================================================= -->
+  <div id="product-modal-backdrop" class="drawer-backdrop fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div id="product-modal-box" class="modal-container relative w-full max-w-4xl bg-darkCharcoal border border-metallicGold/40 rounded-2xl overflow-hidden shadow-2xl my-8">
+      <!-- Close Button -->
+      <button id="close-product-modal" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-deepBlack/80 border border-metallicGold/40 text-white hover:text-champagneGold flex items-center justify-center transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div id="product-modal-content" class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       VANILLA JAVASCRIPT APPLICATION LOGIC
+  ================================================================= -->
+  <script>
+    /* =================================================================
+       1. KATALOG VA MAHSULOTLAR MA'LUMOTLAR BAZASI (16 TA UNIKAL MAHSULOT)
+       Har bir mahsulot va kategoriya alohida yuqori sifatli rasmga ega!
+    ================================================================= */
+    const CATEGORIES = [
+      {
+        name: "Oltin zanjirlar",
+        subtitle: "Bismark, Pankir va Qirollik to‘qimalari",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Erkaklar uzuklari",
+        subtitle: "Oniks, yoqut va muhrli uzuklar",
+        image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Oltin bilaguzuklar",
+        subtitle: "Qattiq va zanjirli sof oltin bilaguzuklar",
+        image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Erkaklar brasletlari",
+        subtitle: "Charm va oltin uyg‘unligidagi zamonaviy brasletlar",
+        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Kulonlar",
+        subtitle: "Gerb, sher va geometrik oltin medalyonlar",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Premium soatlar",
+        subtitle: "Oltin korpusli shveytsarcha mexanizmlar",
+        image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Maxsus kolleksiya",
+        subtitle: "750 probali cheklangan flagman buyumlar",
+        image: "https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    const PRODUCTS = [
+      {
+        id: 1,
+        code: "BG-750-01",
+        name: "IMPERIAL BISMARK ZANJIRI",
+        category: "Oltin zanjirlar",
+        price: 38500000,
+        proba: 750,
+        weight: 42.8,
+        exclusive: true,
+        dimensions: "Uzunligi: 55 sm | Kengligi: 6.5 mm",
+        description: "Qo‘l mehnati bilan to‘qilgan og‘ir vaznli klassik Bismark zanjiri. Mustahkam quti-qulf mexanizmi va 750 probali sof oltin jilosi.",
+        image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 2,
+        code: "BG-585-02",
+        name: "BLACK ONYX SIGNET UZUGI",
+        category: "Erkaklar uzuklari",
+        price: 12900000,
+        proba: 585,
+        weight: 14.2,
+        exclusive: false,
+        dimensions: "O‘lchamlari: 19 – 22.5 | Tosh: Tabiiy Qora Oniks",
+        description: "Tabiiy qora oniks toshi o‘rnatilgan jiddiy erkaklar muhr uzugi. Yon qirralari mat va yaltiroq oltin uyg‘unligida ishlangan.",
+        image: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 3,
+        code: "BG-750-03",
+        name: "SOVEREIGN CHRONO GOLD SOATI",
+        category: "Premium soatlar",
+        price: 64000000,
+        proba: 750,
+        weight: 86.5,
+        exclusive: true,
+        dimensions: "Korpus: 42 mm | Sapfir oyna | 10 ATM",
+        description: "18 karatli (750 proba) oltin korpus va chuqur qora siferblatga ega xronograf soat. Haqiqiy liderlar uchun yaratilgan.",
+        image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 4,
+        code: "BG-585-04",
+        name: "TITAN CUBAN LINK BILAGUZUK",
+        category: "Oltin bilaguzuklar",
+        price: 24600000,
+        proba: 585,
+        weight: 28.4,
+        exclusive: false,
+        dimensions: "Uzunligi: 21 sm | Kengligi: 8 mm",
+        description: "Zich joylashgan Cuban halqalaridan iborat erkaklar oltin bilaguzugi. Bilakda salobatli va ishonchli turadi.",
+        image: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 5,
+        code: "BG-585-05",
+        name: "NOIR LEATHER & GOLD BRASLET",
+        category: "Erkaklar brasletlari",
+        price: 9400000,
+        proba: 585,
+        weight: 10.6,
+        exclusive: false,
+        dimensions: "Uzunligi: 20.5 sm | Tabiiy buzoq charmi",
+        description: "Yuqori sifatli to‘qilgan qora charm va 585 probali oltin plastina hamda magnitli xavfsiz qulf uyg‘unligi.",
+        image: "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 6,
+        code: "BG-750-06",
+        name: "ROYAL LION MEDALYON KULONI",
+        category: "Kulonlar",
+        price: 15800000,
+        proba: 750,
+        weight: 17.9,
+        exclusive: false,
+        dimensions: "Diametri: 28 mm | Qalinligi: 3.2 mm",
+        description: "Kuch va jasorat ramzi bo‘lgan sher tasvirli bo‘rtma oltin medalyon. Har qanday qalinlikdagi zanjirlarga mos tushadi.",
+        image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 7,
+        code: "BG-750-07",
+        name: "APEX DIAMOND EDITION UZUGI",
+        category: "Maxsus kolleksiya",
+        price: 45200000,
+        proba: 750,
+        weight: 22.1,
+        exclusive: true,
+        dimensions: "O‘lchamlari: 19.5 – 23 | Qora brilyantlar",
+        description: "Maxsus kolleksiya durdonasi: 750 probali oltin asosga qora va oq brilyantlar bilan bezatilgan eksklyuziv erkaklar uzugi.",
+        image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 8,
+        code: "BG-585-08",
+        name: "MONACO PANKIR OLTIN ZANJIRI",
+        category: "Oltin zanjirlar",
+        price: 29700000,
+        proba: 585,
+        weight: 34.0,
+        exclusive: false,
+        dimensions: "Uzunligi: 58 sm | Kengligi: 5.5 mm",
+        description: "Olmos qirrali sayqal berilgan klassik Pankir to‘qimali zanjir. Yorug‘likda o‘ziga xos metallik jilo beradi.",
+        image: "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 9,
+        code: "BG-585-09",
+        name: "EMPEROR RUBY SIGNET UZUGI",
+        category: "Erkaklar uzuklari",
+        price: 16400000,
+        proba: 585,
+        weight: 16.8,
+        exclusive: false,
+        dimensions: "O‘lchamlari: 19 – 22 | Yoqut toshli",
+        description: "To‘q qizil yoqut toshi bilan bezatilgan geometrik qirrali oltin uzuk. Kuchli xarakter egalari tanlovi.",
+        image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 10,
+        code: "BG-750-10",
+        name: "GRAND TOURBILLON GOLD SOATI",
+        category: "Premium soatlar",
+        price: 78500000,
+        proba: 750,
+        weight: 94.0,
+        exclusive: false,
+        dimensions: "Korpus: 43 mm | Avtomatik mexanizm",
+        description: "Ochiq mexanizmli skelet siferblat va 750 probali oltin bezelli hashamatli erkaklar qo‘l soati.",
+        image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 11,
+        code: "BG-585-11",
+        name: "VANGUARD RIGID CUFF BILAGUZUK",
+        category: "Oltin bilaguzuklar",
+        price: 21300000,
+        proba: 585,
+        weight: 24.5,
+        exclusive: false,
+        dimensions: "Ichki aylana: 19.5 sm | Mat qoplama",
+        description: "Minimalistik va qat'iy chiziqlarga ega qattiq karkasli oltin bilaguzuk. Soat bilan birga taqish uchun ideal.",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 12,
+        code: "BG-585-12",
+        name: "OBSIDIAN BEAD & GOLD BRASLET",
+        category: "Erkaklar brasletlari",
+        price: 8200000,
+        proba: 585,
+        weight: 8.9,
+        exclusive: false,
+        dimensions: "Tabiiy mat oniks toshlari + 585 oltin",
+        description: "Tabiiy vulkanik qora toshlar va markazida BLACK GOLD muhrli 585 probali oltin silindr o‘rnatilgan braslet.",
+        image: "https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 13,
+        code: "BG-585-13",
+        name: "COMPASS NORTH STAR KULONI",
+        category: "Kulonlar",
+        price: 11500000,
+        proba: 585,
+        weight: 13.1,
+        exclusive: false,
+        dimensions: "O‘lchami: 30x22 mm | Qora emal",
+        description: "Yo‘l ko‘rsatuvchi kompas shaklidagi oltin kulon. Ichki qismi chuqur qora zargarlik emali bilan qoplangan.",
+        image: "https://images.unsplash.com/photo-1608042314453-ae338d80c427?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 14,
+        code: "BG-750-14",
+        name: "ROYAL CROWN KING ZANJIRI",
+        category: "Maxsus kolleksiya",
+        price: 52900000,
+        proba: 750,
+        weight: 58.4,
+        exclusive: false,
+        dimensions: "Uzunligi: 60 sm | Kengligi: 7.5 mm",
+        description: "Murakkab ko‘p qatlamli Qirollik to‘qimasidagi og‘ir vaznli 750 probali oltin zanjir. Individual buyurtma darajasidagi ijro.",
+        image: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 15,
+        code: "BG-585-15",
+        name: "SPARTAN SHIELD MUHR UZUGI",
+        category: "Erkaklar uzuklari",
+        price: 14100000,
+        proba: 585,
+        weight: 15.5,
+        exclusive: false,
+        dimensions: "O‘lchamlari: 19.5 – 23 | Gravirovka uchun tekis yuza",
+        description: "Qadimiy jangchilar qalqoni shaklidan ilhomlangan og‘ir muhr uzuk. Ustki qismiga shaxsiy initsiallarni yozdirish mumkin.",
+        image: "https://images.unsplash.com/photo-1589674781759-c21c37956a44?auto=format&fit=crop&w=900&q=85"
+      },
+      {
+        id: 16,
+        code: "BG-750-16",
+        name: "EXECUTIVE CHRONOGRAPH BLACK",
+        category: "Maxsus kolleksiya",
+        price: 69500000,
+        proba: 750,
+        weight: 89.2,
+        exclusive: false,
+        dimensions: "Korpus: 41 mm | Timsoh terisidan kamar",
+        description: "750 probali oltin korpus va tabiiy qora timsoh terisidan ishlangan kamarli biznes-klass flagman soati.",
+        image: "https://images.unsplash.com/photo-1539874754764-5a96559165b0?auto=format&fit=crop&w=900&q=85"
+      }
+    ];
+
+    /* =================================================================
+       2. STATE VA LOCALSTORAGE BOSHQARUVI
+    ================================================================= */
+    let state = {
+      cart: JSON.parse(localStorage.getItem('blackgold_cart')) || [],
+      wishlist: JSON.parse(localStorage.getItem('blackgold_wishlist')) || [],
+      selectedCategory: 'Barchasi',
+      searchQuery: '',
+      sortBy: 'default'
+    };
+
+    function saveState() {
+      localStorage.setItem('blackgold_cart', JSON.stringify(state.cart));
+      localStorage.setItem('blackgold_wishlist', JSON.stringify(state.wishlist));
+      updateBadges();
+    }
+
+    function formatPrice(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " so‘m";
+    }
+
+    /* =================================================================
+       3. LOADING SCREEN & GOLD PARTICLE ANIMATION
+    ================================================================= */
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const loader = document.getElementById('luxury-loader');
+        if (loader) loader.classList.add('hidden-loader');
+      }, 1500);
+
+      initGoldParticles();
+      initScrollReveal();
+    });
+
+    function initGoldParticles() {
+      const canvas = document.getElementById('gold-particles');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      const particleCount = window.innerWidth < 768 ? 35 : 70;
+      for (let i = 0; i < particleCount; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          radius: Math.random() * 2 + 0.6,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: -(Math.random() * 0.45 + 0.15),
+          alpha: Math.random() * 0.65 + 0.2
+        });
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.y < -10) {
+            p.y = canvas.height + 10;
+            p.x = Math.random() * canvas.width;
+          }
+          if (p.x < -10) p.x = canvas.width + 10;
+          if (p.x > canvas.width + 10) p.x = -10;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(220, 195, 138, ${p.alpha})`;
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = '#C6A04A';
+          ctx.fill();
+        });
+        requestAnimationFrame(animateParticles);
+      }
+      animateParticles();
+    }
+
+    /* =================================================================
+       4. PARALLAX & SCROLL REVEAL & BACK TO TOP
+    ================================================================= */
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+
+      // Hero subtle parallax
+      const heroWrapper = document.getElementById('hero-parallax-wrapper');
+      if (heroWrapper && scrollY < window.innerHeight) {
+        heroWrapper.style.transform = `translateY(${scrollY * 0.28}px)`;
+      }
+
+      // Back to top visibility
+      const backToTop = document.getElementById('back-to-top');
+      if (backToTop) {
+        if (scrollY > 500) {
+          backToTop.classList.remove('opacity-0', 'invisible', 'translate-y-4');
+          backToTop.classList.add('opacity-100', 'visible', 'translate-y-0');
+        } else {
+          backToTop.classList.add('opacity-0', 'invisible', 'translate-y-4');
+          backToTop.classList.remove('opacity-100', 'visible', 'translate-y-0');
+        }
+      }
+    });
+
+    document.getElementById('back-to-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+    }
+
+    /* =================================================================
+       5. RENDER CATEGORIES (7 CATEGORIES)
+    ================================================================= */
+    function renderCategories() {
+      const grid = document.getElementById('categories-grid');
+      if (!grid) return;
+
+      grid.innerHTML = CATEGORIES.map((cat, idx) => {
+        const count = PRODUCTS.filter(p => p.category === cat.name).length;
+        const spanClass = idx === 0 ? 'sm:col-span-2 lg:col-span-2' : '';
+        return `
+          <div
+            onclick="selectCategoryAndScroll('${cat.name}')"
+            class="${spanClass} group relative h-72 sm:h-80 rounded-2xl overflow-hidden cursor-pointer animated-gold-border bg-darkCharcoal"
+          >
+            <div class="img-zoom-container w-full h-full">
+              <img
+                src="${cat.image}"
+                alt="${cat.name}"
+                onerror="this.src='https://placehold.co/800x600/151515/C6A04A?text=${encodeURIComponent(cat.name)}'"
+                class="w-full h-full object-cover brightness-75 group-hover:brightness-90"
+              />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-deepBlack via-deepBlack/45 to-transparent"></div>
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-deepBlack/80 border border-metallicGold/40 text-[11px] text-champagneGold font-semibold">
+              ${count} ta model
+            </div>
+            <div class="absolute bottom-5 left-5 right-5">
+              <p class="text-[11px] uppercase tracking-[0.22em] text-metallicGold mb-1">0${idx + 1} / KOLLEKSIYA</p>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-champagneGold transition">${cat.name}</h3>
+              <p class="text-xs text-white/70 mt-1 line-clamp-1">${cat.subtitle}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectCategoryAndScroll(categoryName) {
+      state.selectedCategory = categoryName;
+      renderFilterPills();
+      renderCatalog();
+      const catalogEl = document.getElementById('catalog');
+      if (catalogEl) catalogEl.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* =================================================================
+       6. FILTER PILLS, SEARCH, SORT & CATALOG RENDERING
+    ================================================================= */
+    function renderFilterPills() {
+      const container = document.getElementById('category-filter-pills');
+      if (!container) return;
+
+      const allCategories = ['Barchasi', ...CATEGORIES.map(c => c.name)];
+      container.innerHTML = allCategories.map(cat => {
+        const isActive = state.selectedCategory === cat;
+        return `
+          <button
+            onclick="setCategoryFilter('${cat}')"
+            class="px-4 py-2.5 rounded-xl text-xs uppercase tracking-wider font-semibold whitespace-nowrap transition ${
+              isActive
+                ? 'gold-btn shadow-md'
+                : 'bg-deepBlack/90 text-white/75 border border-white/10 hover:border-metallicGold/50 hover:text-champagneGold'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function setCategoryFilter(cat) {
+      state.selectedCategory = cat;
+      renderFilterPills();
+      renderCatalog();
+    }
+
+    function getFilteredProducts() {
+      let filtered = [...PRODUCTS];
+
+      // Category filter
+      if (state.selectedCategory !== 'Barchasi') {
+        filtered = filtered.filter(p => p.category === state.selectedCategory);
+      }
+
+      // Search query filter
+      if (state.searchQuery.trim() !== '') {
+        const q = state.searchQuery.toLowerCase().trim();
+        filtered = filtered.filter(p =>
+          p.name.toLowerCase().includes(q) ||
+          p.code.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          String(p.proba).includes(q)
+        );
+      }
+
+      // Sorting
+      if (state.sortBy === 'price-asc') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (state.sortBy === 'price-desc') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (state.sortBy === 'weight-desc') {
+        filtered.sort((a, b) => b.weight - a.weight);
+      }
+
+      return filtered;
+    }
+
+    function renderProductCard(product) {
+      const isWishlisted = state.wishlist.includes(product.id);
+      return `
+        <article class="group bg-darkCharcoal rounded-2xl overflow-hidden animated-gold-border flex flex-col justify-between">
+          <div>
+            <!-- Product Image Container -->
+            <div class="relative h-64 sm:h-72 img-zoom-container bg-deepBlack cursor-pointer" onclick="openProductModal(${product.id})">
+              <img
+                src="${product.image}"
+                alt="${product.name}"
+                onerror="this.src='https://placehold.co/600x600/151515/C6A04A?text=${encodeURIComponent(product.code)}'"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-darkCharcoal via-transparent to-black/30 opacity-80"></div>
+
+              <!-- Top Badges: Proba & Code -->
+              <div class="absolute top-3.5 left-3.5 flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-deepBlack/90 border border-metallicGold/50 text-[11px] font-bold text-champagneGold tracking-wider">
+                  ${product.proba} PROBA
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-deepBlack/80 border border-white/10 text-[10px] text-white/75 font-mono">
+                  ${product.code}
+                </span>
+              </div>
+
+              <!-- Wishlist Heart Button -->
+              <button
+                onclick="event.stopPropagation(); toggleWishlist(${product.id})"
+                aria-label="Sevimlilarga qo‘shish"
+                class="absolute top-3.5 right-3.5 w-9 h-9 rounded-xl bg-deepBlack/85 border ${
+                  isWishlisted ? 'border-metallicGold text-metallicGold' : 'border-white/15 text-white/75 hover:text-champagneGold'
+                } flex items-center justify-center transition"
+              >
+                <svg class="w-4 h-4" fill="${isWishlisted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+              </button>
+
+              <!-- Weight Pill Bottom Left -->
+              <div class="absolute bottom-3 left-3.5 flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-deepBlack/85 border border-white/10 text-[11px] text-white/85">
+                <span class="text-metallicGold font-semibold">Og‘irligi:</span> ${product.weight} g
+              </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="p-5 pb-3">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-metallicGold/90 mb-1">${product.category}</p>
+              <h3
+                onclick="openProductModal(${product.id})"
+                class="font-display text-base sm:text-lg font-bold text-white group-hover:text-champagneGold transition cursor-pointer line-clamp-1"
+              >
+                ${product.name}
+              </h3>
+              <p class="font-display text-lg sm:text-xl font-bold gold-gradient-text mt-2">
+                ${formatPrice(product.price)}
+              </p>
+            </div>
+          </div>
+
+          <!-- Card Action Buttons -->
+          <div class="p-5 pt-2 flex items-center gap-2.5">
+            <button
+              onclick="addToCart(${product.id})"
+              class="gold-btn flex-1 py-3 px-3 rounded-xl text-[11px] uppercase flex items-center justify-center gap-1.5"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+              </svg>
+              <span>Savatchaga</span>
+            </button>
+            <button
+              onclick="openProductModal(${product.id})"
+              class="outline-gold-btn py-3 px-3.5 rounded-xl text-[11px] uppercase font-semibold"
+              title="Batafsil ko‘rish"
+            >
+              Batafsil
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('products-grid');
+      const emptyState = document.getElementById('empty-catalog-state');
+      const counter = document.getElementById('catalog-counter');
+      if (!grid) return;
+
+      const items = getFilteredProducts();
+      if (counter) counter.textContent = `${items.length} ta mahsulot`;
+
+      if (items.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+        grid.innerHTML = items.map(renderProductCard).join('');
+      }
+    }
+
+    function renderExclusiveSection() {
+      const grid = document.getElementById('exclusive-grid');
+      if (!grid) return;
+
+      const exclusiveItems = PRODUCTS.filter(p => p.exclusive);
+      grid.innerHTML = exclusiveItems.map(item => `
+        <div class="bg-darkCharcoal/90 rounded-2xl overflow-hidden animated-gold-border group flex flex-col justify-between">
+          <div>
+            <div class="relative h-72 img-zoom-container cursor-pointer" onclick="openProductModal(${item.id})">
+              <img
+                src="${item.image}"
+                alt="${item.name}"
+                onerror="this.src='https://placehold.co/700x600/151515/C6A04A?text=EXCLUSIVE+750'"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-darkCharcoal via-transparent to-black/30"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-lg bg-metallicGold text-deepBlack text-[11px] font-extrabold tracking-widest uppercase">
+                EXCLUSIVE ${item.proba}
+              </span>
+              <span class="absolute bottom-3 left-4 text-xs text-champagneGold font-mono">
+                Kod: ${item.code} &bull; ${item.weight} g
+              </span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display text-xl font-bold text-white group-hover:text-champagneGold transition mb-2">${item.name}</h3>
+              <p class="text-white/65 text-xs leading-relaxed mb-4">${item.description}</p>
+              <p class="font-display text-2xl font-bold gold-gradient-text">${formatPrice(item.price)}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex gap-3">
+            <button onclick="addToCart(${item.id})" class="gold-btn flex-1 py-3.5 rounded-xl text-xs uppercase">Savatchaga qo‘shish</button>
+            <button onclick="openProductModal(${item.id})" class="outline-gold-btn px-4 py-3.5 rounded-xl text-xs uppercase font-semibold">Ko‘rish</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* =================================================================
+       7. PRODUCT QUICK-VIEW MODAL
+    ================================================================= */
+    function openProductModal(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const isWishlisted = state.wishlist.includes(product.id);
+      const modalContent = document.getElementById('product-modal-content');
+
+      modalContent.innerHTML = `
+        <div class="relative h-80 md:h-full min-h-[380px] bg-deepBlack">
+          <img
+            src="${product.image}"
+            alt="${product.name}"
+            onerror="this.src='https://placehold.co/700x700/080808/C6A04A?text=${encodeURIComponent(product.code)}'"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute top-4 left-4 px-3 py-1.5 rounded-lg bg-deepBlack/90 border border-metallicGold/60 text-xs font-bold text-champagneGold">
+            ${product.proba} PROBA OLTIIN
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-metallicGold mb-2">
+              <span>${product.category}</span>
+              <span>&bull;</span>
+              <span class="font-mono text-white/70">${product.code}</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">${product.name}</h2>
+            <p class="font-display text-2xl sm:text-3xl font-bold gold-gradient-text mb-5">${formatPrice(product.price)}</p>
+
+            <p class="text-white/75 text-sm leading-relaxed mb-6">${product.description}</p>
+
+            <!-- Technical Specifications Box -->
+            <div class="bg-deepBlack/80 border border-white/10 rounded-xl p-4 space-y-2.5 text-xs mb-6">
+              <div class="flex justify-between py-1 border-b border-white/5">
+                <span class="text-white/50">Oltin probasi:</span>
+                <span class="text-champagneGold font-semibold">${product.proba} (Davlat tamg‘asi bilan)</span>
+              </div>
+              <div class="flex justify-between py-1 border-b border-white/5">
+                <span class="text-white/50">Sof og‘irligi:</span>
+                <span class="text-white font-semibold">${product.weight} gramm</span>
+              </div>
+              <div class="flex justify-between py-1 border-b border-white/5">
+                <span class="text-white/50">O‘lchamlari:</span>
+                <span class="text-white font-medium text-right">${product.dimensions}</span>
+              </div>
+              <div class="flex justify-between py-1">
+                <span class="text-white/50">To‘plam tarkibi:</span>
+                <span class="text-white font-medium">Buyum, Sertifikat, Barxat quti</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center gap-3">
+              <button onclick="addToCart(${product.id}); closeProductModal();" class="gold-btn flex-1 py-4 rounded-xl text-xs uppercase">
+                Savatchaga qo‘shish
+              </button>
+              <button
+                onclick="toggleWishlist(${product.id}); openProductModal(${product.id});"
+                class="p-4 rounded-xl border ${
+                  isWishlisted ? 'border-metallicGold bg-metallicGold/15 text-metallicGold' : 'border-white/20 text-white hover:border-metallicGold'
+                } transition"
+                title="Sevimlilarga qo‘shish"
+              >
+                <svg class="w-5 h-5" fill="${isWishlisted ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('product-modal-backdrop').classList.add('active');
+      document.getElementById('product-modal-box').classList.add('active');
+    }
+
+    function closeProductModal() {
+      document.getElementById('product-modal-backdrop').classList.remove('active');
+      document.getElementById('product-modal-box').classList.remove('active');
+    }
+
+    /* =================================================================
+       8. CART & WISHLIST INTERACTIVE OPERATIONS
+    ================================================================= */
+    function addToCart(productId) {
+      const existing = state.cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ id: productId, qty: 1 });
+      }
+      saveState();
+      renderCartItems();
+      const prod = PRODUCTS.find(p => p.id === productId);
+      showToast(`"${prod.name}" savatchaga qo‘shildi`, 'gold');
+    }
+
+    function updateCartQty(productId, delta) {
+      const item = state.cart.find(i => i.id === productId);
+      if (!item) return;
+
+      item.qty += delta;
+      if (item.qty <= 0) {
+        state.cart = state.cart.filter(i => i.id !== productId);
+      }
+      saveState();
+      renderCartItems();
+    }
+
+    function removeFromCart(productId) {
+      state.cart = state.cart.filter(i => i.id !== productId);
+      saveState();
+      renderCartItems();
+      showToast("Mahsulot savatchadan olib tashlandi", "info");
+    }
+
+    function toggleWishlist(productId) {
+      const idx = state.wishlist.indexOf(productId);
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (idx > -1) {
+        state.wishlist.splice(idx, 1);
+        showToast(`"${prod.name}" sevimlilardan olib tashlandi`, "info");
+      } else {
+        state.wishlist.push(productId);
+        showToast(`"${prod.name}" sevimlilarga saqlandi`, "gold");
+      }
+      saveState();
+      renderCatalog();
+      renderWishlistItems();
+    }
+
+    function updateBadges() {
+      const totalCartCount = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-count').textContent = totalCartCount;
+      document.getElementById('wishlist-count').textContent = state.wishlist.length;
+    }
+
+    function renderCartItems() {
+      const container = document.getElementById('cart-items-container');
+      const totalPriceEl = document.getElementById('cart-total-price');
+      const totalWeightEl = document.getElementById('cart-total-weight');
+      const footer = document.getElementById('cart-footer');
+
+      if (!container) return;
+
+      if (state.cart.length === 0) {
+        footer.classList.add('hidden');
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <div class="w-16 h-16 rounded-full bg-metallicGold/10 border border-metallicGold/30 flex items-center justify-center text-metallicGold mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z" />
+              </svg>
+            </div>
+            <h4 class="font-display text-lg text-white mb-2">Savatchangiz bo‘sh</h4>
+            <p class="text-xs text-white/55 max-w-xs mb-6">O‘zingizga yoqqan oltin zanjir, uzuk yoki soatni tanlab savatchaga qo‘shing.</p>
+            <button onclick="closeCartDrawer()" class="gold-btn px-6 py-3 rounded-xl text-xs uppercase">Kolleksiyani ko‘rish</button>
+          </div>
+        `;
+        return;
+      }
+
+      footer.classList.remove('hidden');
+      let totalSum = 0;
+      let totalWeight = 0;
+
+      container.innerHTML = state.cart.map(cartItem => {
+        const prod = PRODUCTS.find(p => p.id === cartItem.id);
+        if (!prod) return '';
+        totalSum += prod.price * cartItem.qty;
+        totalWeight += prod.weight * cartItem.qty;
+
+        return `
+          <div class="flex gap-3.5 bg-deepBlack/80 p-3.5 rounded-xl border border-white/10">
+            <img src="${prod.image}" alt="${prod.name}" class="w-20 h-20 rounded-lg object-cover shrink-0 border border-metallicGold/25" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-display text-xs sm:text-sm font-bold text-white truncate">${prod.name}</h4>
+                <button onclick="removeFromCart(${prod.id})" class="text-white/40 hover:text-red-400 transition" title="O‘chirish">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
+              <p class="text-[11px] text-white/50 mt-0.5">${prod.proba} Proba &bull; ${prod.weight} g &bull; ${prod.code}</p>
+              <div class="flex items-center justify-between mt-3">
+                <div class="flex items-center gap-2 bg-darkCharcoal border border-white/15 rounded-lg px-2 py-1">
+                  <button onclick="updateCartQty(${prod.id}, -1)" class="w-5 h-5 flex items-center justify-center text-champagneGold hover:text-white font-bold">-</button>
+                  <span class="text-xs font-bold text-white min-w-[16px] text-center">${cartItem.qty}</span>
+                  <button onclick="updateCartQty(${prod.id}, 1)" class="w-5 h-5 flex items-center justify-center text-champagneGold hover:text-white font-bold">+</button>
+                </div>
+                <span class="text-xs font-bold text-champagneGold">${formatPrice(prod.price * cartItem.qty)}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      totalPriceEl.textContent = formatPrice(totalSum);
+      totalWeightEl.textContent = `${totalWeight.toFixed(1)} g`;
+    }
+
+    function renderWishlistItems() {
+      const container = document.getElementById('wishlist-items-container');
+      if (!container) return;
+
+      if (state.wishlist.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <div class="w-16 h-16 rounded-full bg-metallicGold/10 border border-metallicGold/30 flex items-center justify-center text-metallicGold mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+              </svg>
+            </div>
+            <h4 class="font-display text-lg text-white mb-2">Sevimlilar ro‘yxati bo‘sh</h4>
+            <p class="text-xs text-white/55 max-w-xs">Mahsulot kartasidagi yurakcha belgisini bosib, o‘zingizga yoqqan buyumlarni saqlab qo‘ying.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.wishlist.map(id => {
+        const prod = PRODUCTS.find(p => p.id === id);
+        if (!prod) return '';
+        return `
+          <div class="flex gap-3.5 bg-deepBlack/80 p-3.5 rounded-xl border border-white/10">
+            <img src="${prod.image}" alt="${prod.name}" class="w-20 h-20 rounded-lg object-cover shrink-0 border border-metallicGold/25" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-display text-xs sm:text-sm font-bold text-white truncate">${prod.name}</h4>
+                <button onclick="toggleWishlist(${prod.id})" class="text-white/40 hover:text-red-400" title="O‘chirish">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
+              <p class="text-xs font-bold text-champagneGold mt-1">${formatPrice(prod.price)}</p>
+              <button onclick="addToCart(${prod.id}); closeWishlistDrawer(); openCartDrawer();" class="mt-2.5 w-full py-1.5 px-3 rounded-lg bg-metallicGold/15 border border-metallicGold/50 hover:bg-metallicGold hover:text-deepBlack text-[11px] font-semibold text-champagneGold uppercase transition">
+                Savatchaga o‘tkazish
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* =================================================================
+       9. TELEGRAM DIRECT ORDER INTEGRATION
+    ================================================================= */
+    document.getElementById('telegram-order-btn').addEventListener('click', () => {
+      if (state.cart.length === 0) return;
+
+      const customerName = document.getElementById('order-customer-name').value.trim() || "Ko‘rsatilmagan";
+      const customerPhone = document.getElementById('order-customer-phone').value.trim() || "Ko‘rsatilmagan";
+
+      let totalSum = 0;
+      let totalWeight = 0;
+      let itemsText = "";
+
+      state.cart.forEach((item, index) => {
+        const prod = PRODUCTS.find(p => p.id === item.id);
+        if (prod) {
+          const lineTotal = prod.price * item.qty;
+          totalSum += lineTotal;
+          totalWeight += prod.weight * item.qty;
+          itemsText += `${index + 1}. ${prod.name} (${prod.code}) — ${prod.proba} proba, ${prod.weight}g x ${item.qty} dona = ${formatPrice(lineTotal)}\n`;
+        }
+      });
+
+      const message =
+        `👑 BLACK GOLD — YANGI BUYURTMA\n` +
+        `----------------------------------\n` +
+        `👤 Mijoz: ${customerName}\n` +
+        `📞 Telefon: ${customerPhone}\n` +
+        `----------------------------------\n` +
+        `🛍 TANLANGAN BUYUMLAR:\n${itemsText}` +
+        `----------------------------------\n` +
+        `⚖️ Umumiy og‘irlik: ${totalWeight.toFixed(1)} g\n` +
+        `💰 JAMI SUMMA: ${formatPrice(totalSum)}\n` +
+        `🎁 Qadoq: Premium Black Gold quti + Sertifikat`;
+
+      const encodedText = encodeURIComponent(message);
+      const telegramShareUrl = `https://t.me/share/url?url=${encodeURIComponent('https://blackgold.uz')}&text=${encodedText}`;
+
+      showToast("Buyurtma matni tayyorlandi! Telegram oynasi ochilmoqda...", "gold");
+      window.open(telegramShareUrl, '_blank', 'noopener');
+    });
+
+    /* =================================================================
+       10. DRAWERS, MODALS & TOAST NOTIFICATIONS
+    ================================================================= */
+    function openCartDrawer() {
+      renderCartItems();
+      document.getElementById('cart-backdrop').classList.add('active');
+      document.getElementById('cart-panel').classList.add('active');
+    }
+    function closeCartDrawer() {
+      document.getElementById('cart-backdrop').classList.remove('active');
+      document.getElementById('cart-panel').classList.remove('active');
+    }
+
+    function openWishlistDrawer() {
+      renderWishlistItems();
+      document.getElementById('wishlist-backdrop').classList.add('active');
+      document.getElementById('wishlist-panel').classList.add('active');
+    }
+    function closeWishlistDrawer() {
+      document.getElementById('wishlist-backdrop').classList.remove('active');
+      document.getElementById('wishlist-panel').classList.remove('active');
+    }
+
+    function openMobileMenu() {
+      document.getElementById('mobile-drawer-backdrop').classList.add('active');
+      document.getElementById('mobile-drawer-panel').classList.add('active');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-drawer-backdrop').classList.remove('active');
+      document.getElementById('mobile-drawer-panel').classList.remove('active');
+    }
+
+    function showToast(message, type = 'gold') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3.5 rounded-xl bg-darkCharcoal/95 backdrop-blur-md border ${
+        type === 'gold' ? 'border-metallicGold text-white' : 'border-white/20 text-white/90'
+      } shadow-2xl transform translate-y-4 opacity-0 transition-all duration-300`;
+
+      toast.innerHTML = `
+        <span class="w-2.5 h-2.5 rounded-full ${type === 'gold' ? 'bg-metallicGold' : 'bg-white/60'} shrink-0"></span>
+        <span class="text-xs sm:text-sm font-medium">${message}</span>
+      `;
+
+      container.appendChild(toast);
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    /* =================================================================
+       11. EVENT LISTENERS INITIALIZATION
+    ================================================================= */
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCategories();
+      renderFilterPills();
+      renderCatalog();
+      renderExclusiveSection();
+      updateBadges();
+
+      // Search input listener
+      const searchInput = document.getElementById('product-search-input');
+      const clearBtn = document.getElementById('clear-search-btn');
+
+      searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        if (state.searchQuery.length > 0) {
+          clearBtn.classList.remove('hidden');
+        } else {
+          clearBtn.classList.add('hidden');
+        }
+        renderCatalog();
+      });
+
+      clearBtn.addEventListener('click', () => {
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        renderCatalog();
+      });
+
+      // Nav search button scrolls to search input
+      document.getElementById('nav-search-btn').addEventListener('click', () => {
+        document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => searchInput.focus(), 500);
+      });
+
+      // Sort select listener
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        renderCatalog();
+      });
+
+      // Reset filters button
+      document.getElementById('reset-filters-btn').addEventListener('click', () => {
+        state.selectedCategory = 'Barchasi';
+        state.searchQuery = '';
+        state.sortBy = 'default';
+        searchInput.value = '';
+        document.getElementById('sort-select').value = 'default';
+        clearBtn.classList.add('hidden');
+        renderFilterPills();
+        renderCatalog();
+      });
+
+      // Drawer triggers
+      document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCartDrawer);
+      document.getElementById('cart-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'cart-backdrop') closeCartDrawer();
+      });
+
+      document.getElementById('open-wishlist-btn').addEventListener('click', openWishlistDrawer);
+      document.getElementById('close-wishlist-btn').addEventListener('click', closeWishlistDrawer);
+      document.getElementById('close-wishlist-footer-btn').addEventListener('click', closeWishlistDrawer);
+      document.getElementById('wishlist-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'wishlist-backdrop') closeWishlistDrawer();
+      });
+
+      // Mobile menu triggers
+      document.getElementById('mobile-menu-btn').addEventListener('click', openMobileMenu);
+      document.getElementById('close-mobile-menu').addEventListener('click', closeMobileMenu);
+      document.getElementById('mobile-drawer-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'mobile-drawer-backdrop') closeMobileMenu();
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      // Product modal close
+      document.getElementById('close-product-modal').addEventListener('click', closeProductModal);
+      document.getElementById('product-modal-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'product-modal-backdrop') closeProductModal();
+      });
+
+      // Escape key closes modals/drawers
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeProductModal();
+          closeCartDrawer();
+          closeWishlistDrawer();
+          closeMobileMenu();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
